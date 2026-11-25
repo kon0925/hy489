@@ -15,4 +15,6 @@ hyperlipidaemia,L2,medications,RxNorm,312961,simvastatin 20 MG Oral Tablet,START
 smoking,S1;S2,observations,LOINC,72166-2,Tobacco smoking status NHIS,last before index; S1 never/former/current; S2 current vs not
 pregnancy,G1,conditions,SNOMED,72892002,Normal pregnancy,exclude if START in [-365;0]; censor at START in follow-up
 nc_outcome,NCO,conditions,SNOMED,195662009,Acute viral pharyngitis,new START in [+1;+730]
+nc_outcome,NCO2,conditions,SNOMED,40055000,Chronic sinusitis,new START in [+1;+730]
+nc_outcome,NCO3,conditions,SNOMED,196416002,Otitis media,new START in [+1;+730]
 nc_exposure,NCE,medications,RxNorm,308192,amoxicillin 500 MG Oral Capsule,first START = index
