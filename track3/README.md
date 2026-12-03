@@ -9,6 +9,7 @@ Python 3, standard library only. From a fresh clone of this repository:
 ```
 cd track3
 python3 feasibility.py      # counts used to choose the question
+python3 dataset.py          # analysis dataset, Table 1, flow, missingness -> outputs/
 ```
 
 More steps (`dataset.py`, `analysis.py`) will be added as they are written.
