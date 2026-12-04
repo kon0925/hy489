@@ -1,0 +1,13 @@
+analysis,n_treated,n_comparator,naive,naive_lo,naive_hi,adjusted,adjusted_lo,adjusted_hi,events_treated,events_comparator
+MAIN metformin E1 P1 O1,11,85,-8.43,-23.253,6.844,-7.996,-15.353,-0.763,,
+stratified by age band (metformin E1 P1 O1),11,85,,,,-9.039,-24.028,6.771,,
+sens E2 (sustained start; uses post-index dispenses),11,85,-8.43,-23.253,6.844,-7.996,-15.353,-0.763,,
+sens P2 population,31,85,-1.817,-11.804,7.525,-1.369,-7.857,5.285,,
+sens O2 outcome,5,52,-4.674,-15.216,6.9,-9.893,-19.295,1.542,,
+sens O1-short outcome,6,42,-10.683,-33.811,7.458,-5.68,-17.714,4.513,,
+NCO nco_pharyngitis (risk difference),36,324,0.049,-0.009,0.137,0.058,-0.002,0.151,2,2
+NCO nco_sinusitis (risk difference),36,324,0.0,0.0,0.0,0.0,0.0,0.0,0,0
+NCO nco_otitis (risk difference),36,324,-0.003,-0.009,0.0,-0.002,-0.008,0.0,0,1
+NCE amoxicillin P1 O1,13,83,-6.653,-20.623,6.525,-2.206,-12.298,8.065,,
+PC inject -2 kg into amoxicillin P1 O1 (truth = -2),13,83,-8.653,-22.623,4.525,-4.206,-14.298,6.065,,
+PC inject -5 kg into amoxicillin P1 O1 (truth = -5),13,83,-11.653,-25.623,1.525,-7.206,-17.298,3.065,,
