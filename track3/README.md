@@ -10,6 +10,7 @@ Python 3, standard library only. From a fresh clone of this repository:
 cd track3
 python3 feasibility.py      # counts used to choose the question
 python3 dataset.py          # analysis dataset, Table 1, flow, missingness -> outputs/
+python3 r2_label.py         # Article 77 description and Article 78 label for R2 -> outputs/r2_label.md
 ```
 
 More steps (`dataset.py`, `analysis.py`) will be added as they are written.
