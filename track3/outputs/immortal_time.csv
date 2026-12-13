@@ -1,0 +1,3 @@
+version,deaths_exposed,py_exposed,deaths_unexposed,py_unexposed,rate_ratio
+"naive (ever treated, clock from first encounter)",13,10637.3,55,44702.5,0.99
+correct (time before first prescription is unexposed),13,6042.8,55,49297.0,1.93

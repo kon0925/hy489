@@ -1,0 +1,24 @@
+analysis,n_treated,n_comparator,naive,naive_lo,naive_hi,adjusted,adjusted_lo,adjusted_hi,events_treated,events_comparator
+MAIN metformin E1 P1 O1 [protocol covariates],11,85,-8.43,-23.253,6.844,-7.018,-16.73,2.405,,
+"ADDITIONAL main, 5 covariates (NOT pre-specified)",11,85,-8.43,-23.253,6.844,-7.996,-15.353,-0.763,,
+stratified by age band x weight band (E1 P1 O1),11,85,,,,-3.794,-14.56,7.631,,
+sens E1 P1 O2,5,52,-4.674,-15.216,6.9,-7.158,-22.449,8.128,,
+sens E1 P1 O1-short,6,42,-10.683,-33.811,7.458,-9.569,-30.364,7.361,,
+sens E1 P2 O1,31,85,-1.817,-11.804,7.525,-0.265,-7.495,6.747,,
+sens E1 P2 O2,19,52,-0.05,-9.43,9.56,1.619,-9.11,13.092,,
+sens E1 P2 O1-short,15,42,0.627,-14.033,13.822,-0.928,-14.413,11.69,,
+"sens E2 P1 O1 (post-index dispenses, biased by design)",11,85,-8.43,-23.253,6.844,-7.018,-16.73,2.405,,
+"sens E2 P1 O2 (post-index dispenses, biased by design)",5,52,-4.674,-15.216,6.9,-7.158,-22.449,8.128,,
+sens E2 P1 O1-short,6,42,-10.683,-33.811,7.458,-9.569,-30.364,7.361,,
+"sens E2 P2 O1 (post-index dispenses, biased by design)",26,85,-1.206,-11.547,8.674,-0.142,-7.456,7.607,,
+"sens E2 P2 O2 (post-index dispenses, biased by design)",15,52,0.24,-9.978,10.846,2.971,-7.45,14.158,,
+sens E2 P2 O1-short,13,42,2.021,-13.509,15.85,-0.354,-13.51,10.459,,
+sens T2D only (E1 P1 O1),7,36,-13.46,-34.392,10.208,0.217,-14.551,15.638,,
+NCO nco_pharyngitis (risk difference),36,324,0.049,-0.009,0.137,0.058,-0.005,0.152,2,2
+NCO nco_sinusitis (risk difference),36,324,0.0,0.0,0.0,0.0,0.0,0.0,0,0
+NCO nco_otitis (risk difference),36,324,-0.003,-0.009,0.0,-0.001,-0.006,0.004,0,1
+NCE amoxicillin P1 O1,13,83,-6.653,-20.623,6.525,-2.985,-14.076,8.174,,
+PC inject -2 kg into metformin P1 O1 (expect adjusted -9.0),11,85,-10.43,-25.253,4.844,-9.018,-18.73,0.405,,
+PC inject -2 kg into amoxicillin P1 (extra) O1 (expect adjusted -5.0),13,83,-8.653,-22.623,4.525,-4.985,-16.076,6.174,,
+PC inject -5 kg into metformin P1 O1 (expect adjusted -12.0),11,85,-13.43,-28.253,1.844,-12.018,-21.73,-2.595,,
+PC inject -5 kg into amoxicillin P1 (extra) O1 (expect adjusted -8.0),13,83,-11.653,-25.623,1.525,-7.985,-19.076,3.174,,
